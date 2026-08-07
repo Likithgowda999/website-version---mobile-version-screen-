@@ -1,0 +1,56 @@
+.hero{
+height:420px;
+border-radius:20px;
+overflow:hidden;
+position:relative;
+margin-bottom:50px;
+
+background-image:
+linear-gradient(
+rgba(8,20,61,.55),
+rgba(8,20,61,.55)
+),
+url("https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=1600");
+
+background-size:cover;
+background-position:center;
+}
+
+.overlay{
+height:100%;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+color:white;
+text-align:center;
+padding:30px;
+}
+
+.overlay h1{
+font-size:38px;
+margin-bottom:20px;
+}
+
+.overlay p{
+font-size:20px; 
+max-width:700px;
+line-height:1.7;
+}
+
+/* Mobile */
+@media screen and (max-width:768px){
+
+.hero{
+    flex-direction:column;
+    text-align:center;
+    padding:40px 20px;
+}
+.hero h1{
+    font-size:36px;
+}
+
+.hero p{
+    font-size:16px;
+}
+    }
